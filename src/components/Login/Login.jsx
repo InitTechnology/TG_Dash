@@ -380,7 +380,7 @@ const Login = () => {
 
                   <option value="Ahmedabad-Bodakdev">Ahmedabad-Bodakdev</option>
                   <option value="Ahmedabad-Motera">Ahmedabad-Motera</option>
-                  <option value="Ahmedabad-Nikol">Ahmedabad-Nikol</option>
+                  {/* <option value="Ahmedabad-Nikol">Ahmedabad-Nikol</option> */}
 
                   <option value="Anand">Anand</option>
 
