@@ -161,7 +161,7 @@ const StudentConsultations = forwardRef((props, ref) => {
       subAreas: [
         { value: "ahmedabad_bodakdev", label: "Ahmedabad-Bodakdev" },
         { value: "ahmedabad_motera", label: "Ahmedabad-Motera" },
-        { value: "ahmedabad_nikol", label: "Ahmedabad-Nikol" },
+        // { value: "ahmedabad_nikol", label: "Ahmedabad-Nikol" },
       ],
     },
     { value: "jamnagar", label: "Jamnagar" },
@@ -1047,7 +1047,7 @@ const StudentConsultations = forwardRef((props, ref) => {
                       Ahmedabad-Bodakdev
                     </option>
                     <option value="Ahmedabad-Motera">Ahmedabad-Motera</option>
-                    <option value="Ahmedabad-Nikol">Ahmedabad-Nikol</option>
+                    {/* <option value="Ahmedabad-Nikol">Ahmedabad-Nikol</option> */}
                     <option value="Anand">Anand</option>
                     <option value="Chandigarh">Chandigarh</option>
                     <option value="Delhi">Delhi</option>

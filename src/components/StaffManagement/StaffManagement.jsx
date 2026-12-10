@@ -524,9 +524,9 @@ const StaffManagement = () => {
                           <option value="Ahmedabad-Motera">
                             Ahmedabad-Motera
                           </option>
-                          <option value="Ahmedabad-Nikol">
+                          {/* <option value="Ahmedabad-Nikol">
                             Ahmedabad-Nikol
-                          </option>
+                          </option> */}
                           <option value="Anand">Anand</option>
                           <option value="Chandigarh">Chandigarh</option>
                           <option value="Delhi">Delhi</option>
